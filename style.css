@@ -1,0 +1,11 @@
+body{margin:0;font-family:system-ui,-apple-system,"Hiragino Sans","Yu Gothic UI","Meiryo",sans-serif;line-height:1.8;color:#1d2430;background:#f4f6f9}
+main{max-width:760px;margin:0 auto;padding:32px 20px 64px;background:#fff;min-height:100vh;box-sizing:border-box}
+header{display:flex;align-items:center;gap:14px;margin-bottom:24px}
+header img{width:56px;height:56px;border-radius:12px}
+h1{font-size:1.5rem;margin:0}
+h2{font-size:1.15rem;margin-top:2em;border-left:4px solid #1b5fa8;padding-left:10px}
+.meta{color:#5a6575;font-size:.9rem}
+nav{margin:8px 0 24px}
+a{color:#1b5fa8}
+hr{border:0;border-top:1px solid #dde2e8;margin:48px 0}
+footer{margin-top:48px;color:#5a6575;font-size:.85rem}
